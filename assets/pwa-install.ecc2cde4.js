@@ -1,1 +1,0 @@
-import{b as t}from"./index.4dbd6c14.js";import{i as a}from"./use-pwa-install.4bea3a72.js";import"./analytics-service.ca175faa.js";import"./catalog-service.d2d6d3e4.js";var p=t(()=>{a()});export{p as default};
